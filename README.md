@@ -1,5 +1,9 @@
 # AI CFO Toolkit
 
+[![Tests](https://github.com/dhkcapital3-hub/ai-cfo-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/dhkcapital3-hub/ai-cfo-toolkit/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
+
 Small, auditable FP&A helpers for startups and fractional CFOs.
 
 No API keys. No network calls. No black box. Every number can be
@@ -7,6 +11,12 @@ traced back to its inputs, and every draft commentary is marked
 for human review before it goes to a board or investor.
 
 Built by Diana Kwon.
+
+## Who it's for
+
+The founder or fractional CFO doing a real monthly close with no
+FP&A team behind them — the company too small for enterprise
+software, too serious for a spreadsheet and gut feel.
 
 ## What it does
 
@@ -21,6 +31,14 @@ Built by Diana Kwon.
 - **Draft variance commentary** — deterministic first-draft text
   with the exact numbers filled in. It never invents a cause.
 
+## Install
+
+```bash
+git clone https://github.com/dhkcapital3-hub/ai-cfo-toolkit.git
+cd ai-cfo-toolkit
+pip install -e ".[dev]"
+```
+
 ## Quick start
 
 ```bash
@@ -32,6 +50,9 @@ Or with your own CSV (`line,actual,budget,kind`):
 ```bash
 python -m ai_cfo_toolkit.cli --csv examples/sample_budget_actual.csv
 ```
+
+The example month: $118,000 revenue vs $110,000 budget, $420,000
+cash at a $35,000 monthly burn — 12.0 months of runway.
 
 In Python:
 
@@ -55,6 +76,14 @@ print(scenario_forecast(300000))  # {'bear': 270000.0, 'base': 300000, 'bull': 3
 ```bash
 python -m pytest tests -q
 ```
+
+Tests also run automatically on every push via GitHub Actions.
+
+## Companion tool
+
+[annual-budget-builder](https://github.com/dhkcapital3-hub/annual-budget-builder)
+— turn last year's actuals into next year's monthly budget: growth
+per line, seasonality phasing, quarterly totals, and a draft summary.
 
 ## Status
 
