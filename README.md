@@ -34,6 +34,12 @@ software, too serious for a spreadsheet and gut feel.
 ## Install
 
 ```bash
+pip install ai-cfo-toolkit
+```
+
+Or from source:
+
+```bash
 git clone https://github.com/dhkcapital3-hub/ai-cfo-toolkit.git
 cd ai-cfo-toolkit
 pip install -e ".[dev]"

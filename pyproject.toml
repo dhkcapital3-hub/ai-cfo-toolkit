@@ -6,9 +6,31 @@ build-backend = "setuptools.build_meta"
 name = "ai-cfo-toolkit"
 version = "0.1.0"
 description = "Small, auditable FP&A helpers for startups: variance, forecasts, runway, and a monthly CFO pack"
-authors = [{name = "Diana Kwon"}]
+readme = "README.md"
+authors = [{name = "Diana Kwon", email = "godiana1101@gmail.com"}]
 license = {text = "MIT"}
 requires-python = ">=3.10"
+keywords = ["finance", "fp-and-a", "cfo", "startup-finance", "python"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial",
+]
+
+[project.urls]
+Homepage = "https://github.com/dhkcapital3-hub/ai-cfo-toolkit"
+Source = "https://github.com/dhkcapital3-hub/ai-cfo-toolkit"
+"Bug Tracker" = "https://github.com/dhkcapital3-hub/ai-cfo-toolkit/issues"
+
+[project.scripts]
+ai-cfo-toolkit = "ai_cfo_toolkit.cli:main"
 
 [project.optional-dependencies]
 dev = ["pytest"]
