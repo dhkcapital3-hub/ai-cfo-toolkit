@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
 
-Small, auditable FP&A helpers for startups and fractional CFOs.
+Small, auditable FP&A helpers for small businesses.
 
 No API keys. No network calls. No black box. Every number can be
 traced back to its inputs, and every draft commentary is marked
@@ -14,7 +14,7 @@ Built by Diana Kwon.
 
 ## Who it's for
 
-The founder or fractional CFO doing a real monthly close with no
+Small businesses doing a real monthly close with no
 FP&A team behind them — the company too small for enterprise
 software, too serious for a spreadsheet and gut feel.
 
