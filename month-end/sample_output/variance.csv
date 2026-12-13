@@ -1,0 +1,13 @@
+category,kind,actual,budget,variance,variance_pct,favourable,flagged,prior_month_actual
+Sponsorships,revenue,18500.00,14000.00,4500.00,0.3214,True,True,13500.00
+Platform payouts,revenue,5980.40,6500.00,-519.60,-0.0799,False,False,6380.22
+Consulting & workshops,revenue,4000.00,4000.00,0.00,0.0000,True,False,4000.00
+Contractors,expense,9650.00,7500.00,2150.00,0.2867,False,True,7350.00
+Equipment,expense,2229.00,500.00,1729.00,3.4580,False,True,412.00
+Advertising,expense,3240.00,2000.00,1240.00,0.6200,False,True,1830.00
+Travel,expense,412.00,800.00,-388.00,-0.4850,True,False,804.60
+Software & subscriptions,expense,566.49,700.00,-133.51,-0.1907,True,False,566.49
+Meals,expense,228.85,300.00,-71.15,-0.2372,True,False,225.15
+Bank fees,expense,45.00,20.00,25.00,1.2500,False,False,15.00
+Rent & coworking,expense,1800.00,1800.00,0.00,0.0000,True,False,1800.00
+Professional fees,expense,650.00,650.00,0.00,0.0000,True,False,650.00

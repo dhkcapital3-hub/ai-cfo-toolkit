@@ -1,0 +1,69 @@
+date,source,source_row,description,amount,category,kind,matched_rule
+2026-10-01,chase_checking.csv,29,WEWORK MEMBERSHIP OCT,-1800.00,Rent & coworking,expense,WEWORK
+2026-10-02,chase_card.csv,38,ADOBE *CREATIVE CLD,-89.99,Software & subscriptions,expense,ADOBE
+2026-10-02,chase_card.csv,39,EPIDEMIC SOUND,-49.00,Software & subscriptions,expense,EPIDEMIC SOUND
+2026-10-03,chase_checking.csv,28,ORIG CO NAME:NORTHPEAK OUTDOOR SPONSORSHIP,7000.00,Sponsorships,revenue,SPONSORSHIP
+2026-10-04,chase_card.csv,37,FRAME.IO SUBSCRIPTION,-75.00,Software & subscriptions,expense,FRAME.IO
+2026-10-05,chase_card.csv,36,GOOGLE WORKSPACE,-72.00,Software & subscriptions,expense,GOOGLE WORKSPACE
+2026-10-05,chase_checking.csv,27,PAYPAL TRANSFER EDITOR M RIVERA INV 1009,-3800.00,Contractors,expense,EDITOR
+2026-10-06,chase_card.csv,35,META ADS,-950.00,Advertising,expense,META ADS
+2026-10-07,chase_checking.csv,26,ONLINE TRANSFER TO SAV XXXX,-3000.00,Transfer to savings,exclude,TRANSFER TO SAV
+2026-10-09,chase_card.csv,34,GOOGLE ADS,-880.00,Advertising,expense,GOOGLE ADS
+2026-10-10,chase_card.csv,33,AUTOMATIC PAYMENT - THANK YOU,4210.55,Credit card payment,exclude,AUTOMATIC PAYMENT - THANK YOU
+2026-10-10,chase_checking.csv,25,CHASE CREDIT CRD AUTOPAY,-4210.55,Credit card payment,exclude,AUTOPAY
+2026-10-11,chase_card.csv,32,DROPBOX BUSINESS,-90.00,Software & subscriptions,expense,DROPBOX
+2026-10-12,chase_checking.csv,24,ORIG CO NAME:HALVERSON CONSULTING WORKSHOP,4000.00,Consulting & workshops,revenue,CONSULTING
+2026-10-13,chase_card.csv,31,DELTA AIR LINES,-486.20,Travel,expense,DELTA
+2026-10-14,chase_card.csv,30,HILTON GARDEN INN,-318.40,Travel,expense,HILTON
+2026-10-15,chase_checking.csv,23,GOOGLE YOUTUBE PARTNER PAYMT,6380.22,Platform payouts,revenue,YOUTUBE PARTNER
+2026-10-16,chase_card.csv,29,SWEETGREEN,-64.75,Meals,expense,SWEETGREEN
+2026-10-18,chase_checking.csv,22,PAYPAL TRANSFER EDITOR K OSEI INV 2210,-3550.00,Contractors,expense,EDITOR
+2026-10-19,chase_card.csv,28,B&H PHOTO 800-606-6969,-412.00,Equipment,expense,B&H PHOTO
+2026-10-20,chase_checking.csv,21,ORIG CO NAME:BRIGHTLINE APPS SPONSORSHIP,6500.00,Sponsorships,revenue,SPONSORSHIP
+2026-10-21,chase_card.csv,27,NOTION LABS,-48.00,Software & subscriptions,expense,NOTION
+2026-10-22,chase_checking.csv,20,LEDGERWISE BOOKKEEPING,-650.00,Professional fees,expense,BOOKKEEPING
+2026-10-23,chase_card.csv,26,CANVA* PRO,-55.00,Software & subscriptions,expense,CANVA
+2026-10-25,chase_checking.csv,19,ONLINE TRANSFER TO OWNER DRAW,-4000.00,Owner draw,exclude,OWNER DRAW
+2026-10-27,chase_card.csv,25,JOES PIZZA BROOKLYN,-118.30,Meals,expense,JOES PIZZA
+2026-10-29,chase_card.csv,24,SLACK TECHNOLOGIES,-87.50,Software & subscriptions,expense,SLACK
+2026-10-30,chase_card.csv,23,SQ *BLUE BOTTLE COFFEE,-42.10,Meals,expense,BLUE BOTTLE
+2026-10-31,chase_checking.csv,18,MONTHLY SERVICE FEE,-15.00,Bank fees,expense,SERVICE FEE
+2026-11-01,chase_checking.csv,17,WEWORK MEMBERSHIP NOV,-1800.00,Rent & coworking,expense,WEWORK
+2026-11-02,chase_card.csv,21,ADOBE *CREATIVE CLD,-89.99,Software & subscriptions,expense,ADOBE
+2026-11-02,chase_card.csv,22,EPIDEMIC SOUND,-49.00,Software & subscriptions,expense,EPIDEMIC SOUND
+2026-11-03,chase_checking.csv,16,ORIG CO NAME:NORTHPEAK OUTDOOR SPONSORSHIP,7000.00,Sponsorships,revenue,SPONSORSHIP
+2026-11-04,chase_card.csv,20,FRAME.IO SUBSCRIPTION,-75.00,Software & subscriptions,expense,FRAME.IO
+2026-11-04,chase_checking.csv,15,PAYPAL TRANSFER EDITOR M RIVERA INV 1014,-3800.00,Contractors,expense,EDITOR
+2026-11-05,chase_card.csv,18,GOOGLE WORKSPACE,-72.00,Software & subscriptions,expense,GOOGLE WORKSPACE
+2026-11-05,chase_card.csv,19,META ADS,-1640.00,Advertising,expense,META ADS
+2026-11-06,chase_checking.csv,14,ONLINE TRANSFER TO SAV XXXX,-5000.00,Transfer to savings,exclude,TRANSFER TO SAV
+2026-11-08,chase_card.csv,17,GOOGLE ADS,-1600.00,Advertising,expense,GOOGLE ADS
+2026-11-09,chase_card.csv,16,DROPBOX BUSINESS,-90.00,Software & subscriptions,expense,DROPBOX
+2026-11-10,chase_card.csv,15,AUTOMATIC PAYMENT - THANK YOU,5122.40,Credit card payment,exclude,AUTOMATIC PAYMENT - THANK YOU
+2026-11-10,chase_checking.csv,13,CHASE CREDIT CRD AUTOPAY,-5122.40,Credit card payment,exclude,AUTOPAY
+2026-11-11,chase_card.csv,14,OPUSCLIP AI,-228.00,Needs review,review,
+2026-11-12,chase_card.csv,13,B&H PHOTO 800-606-6969,-2349.00,Equipment,expense,B&H PHOTO
+2026-11-12,chase_checking.csv,12,ORIG CO NAME:HALVERSON CONSULTING WORKSHOP,4000.00,Consulting & workshops,revenue,CONSULTING
+2026-11-13,chase_card.csv,11,AMTRAK,-212.00,Travel,expense,AMTRAK
+2026-11-13,chase_card.csv,12,SWEETGREEN,-58.20,Meals,expense,SWEETGREEN
+2026-11-14,chase_checking.csv,11,PAYPAL TRANSFER EDITOR J PARK RUSH EDIT,-2300.00,Contractors,expense,EDITOR
+2026-11-15,chase_checking.csv,10,GOOGLE YOUTUBE PARTNER PAYMT,5980.40,Platform payouts,revenue,YOUTUBE PARTNER
+2026-11-16,chase_card.csv,10,AMZN MKTP US*2K41Z7,-163.48,Needs review,review,
+2026-11-17,chase_checking.csv,9,ZELLE PAYMENT TO S LIN 88213,-450.00,Needs review,review,
+2026-11-18,chase_card.csv,9,NOTION LABS,-48.00,Software & subscriptions,expense,NOTION
+2026-11-18,chase_checking.csv,8,PAYPAL TRANSFER EDITOR K OSEI INV 2231,-3550.00,Contractors,expense,EDITOR
+2026-11-19,chase_card.csv,8,CANVA* PRO,-55.00,Software & subscriptions,expense,CANVA
+2026-11-20,chase_card.csv,7,UBER *TRIP,-41.60,Travel,expense,UBER *TRIP
+2026-11-20,chase_checking.csv,7,ORIG CO NAME:BRIGHTLINE APPS SPONSORSHIP,6500.00,Sponsorships,revenue,SPONSORSHIP
+2026-11-21,chase_card.csv,6,HOTEL INDIGO,-158.40,Travel,expense,HOTEL
+2026-11-21,chase_checking.csv,6,ORIG CO NAME:CASCADE COFFEE CO SPONSORSHIP,5000.00,Sponsorships,revenue,SPONSORSHIP
+2026-11-22,chase_checking.csv,5,LEDGERWISE BOOKKEEPING,-650.00,Professional fees,expense,BOOKKEEPING
+2026-11-23,chase_card.csv,5,JOES PIZZA BROOKLYN,-131.90,Meals,expense,JOES PIZZA
+2026-11-24,chase_card.csv,4,SLACK TECHNOLOGIES,-87.50,Software & subscriptions,expense,SLACK
+2026-11-24,chase_checking.csv,4,REMOTE ONLINE DEPOSIT 4471,1250.00,Needs review,review,
+2026-11-25,chase_checking.csv,3,ONLINE TRANSFER TO OWNER DRAW,-4000.00,Owner draw,exclude,OWNER DRAW
+2026-11-26,chase_card.csv,3,B&H PHOTO 800-606-6969,120.00,Equipment,expense,B&H PHOTO
+2026-11-27,chase_card.csv,2,SQ *BLUE BOTTLE COFFEE,-38.75,Meals,expense,BLUE BOTTLE
+2026-11-28,chase_card.csv,1,SQ *KAI'S KITCHEN,-57.30,Needs review,review,
+2026-11-30,chase_checking.csv,1,WIRE FEE,-30.00,Bank fees,expense,WIRE FEE
+2026-11-30,chase_checking.csv,2,MONTHLY SERVICE FEE,-15.00,Bank fees,expense,SERVICE FEE

@@ -31,6 +31,19 @@ software, too serious for a spreadsheet and gut feel.
 - **Draft variance commentary** — deterministic first-draft text
   with the exact numbers filled in. It never invents a cause.
 
+## Month-end report from raw bank exports
+
+New: [`month-end/`](month-end/) runs the whole month-end budget vs actual
+from the bank and card CSVs a small business already downloads. It sorts
+every transaction by the owner's rules, flags lines off budget, checks that
+the bank balance ties to the cent, drafts the owner's note, and hands the
+judgment calls to ChatGPT without letting it change a number. One file,
+standard library only, so it also runs inside ChatGPT.
+
+```bash
+cd month-end && python3 bva.py --example
+```
+
 ## Install
 
 ```bash

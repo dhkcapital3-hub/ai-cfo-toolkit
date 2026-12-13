@@ -1,0 +1,24 @@
+Subject: Lantern & Oak Media (sample) | November 2026 budget vs actual
+
+Hi,
+
+November 2026 revenue was $28,480 against a budget of $24,500, and expenses were $18,821 against $14,270.
+Net income was $9,659 against a budget of $10,230 (-$571 vs budget).
+5 transactions ($1,250 in, $899 out) matched no rule and are not in these totals until someone categorises them.
+
+Lines past the flag threshold:
+- Sponsorships: $18,500, $4,500 ahead of budget (+32%). Largest items: ORIG CO NAME:NORTHPEAK OUTDOOR SPONSORSHIP $7,000 (Nov 3); ORIG CO NAME:BRIGHTLINE APPS SPONSORSHIP $6,500 (Nov 20); ORIG CO NAME:CASCADE COFFEE CO SPONSORSHIP $5,000 (Nov 21).
+- Contractors: $9,650, $2,150 over budget (+29%). Largest items: PAYPAL TRANSFER EDITOR M RIVERA INV 1014 $3,800 (Nov 4); PAYPAL TRANSFER EDITOR K OSEI INV 2231 $3,550 (Nov 18); PAYPAL TRANSFER EDITOR J PARK RUSH EDIT $2,300 (Nov 14).
+- Equipment: $2,229, $1,729 over budget (+346%). Largest items: B&H PHOTO 800-606-6969 $2,349 (Nov 12); B&H PHOTO 800-606-6969 -$120 (Nov 26).
+- Advertising: $3,240, $1,240 over budget (+62%). Largest items: META ADS $1,640 (Nov 5); GOOGLE ADS $1,600 (Nov 8).
+
+Waiting for you to categorise (review_queue.csv):
+- Nov 11 OPUSCLIP AI -$228.00
+- Nov 16 AMZN MKTP US*2K41Z7 -$163.48
+- Nov 17 ZELLE PAYMENT TO S LIN 88213 -$450.00
+- Nov 24 REMOTE ONLINE DEPOSIT 4471 $1,250.00
+- Nov 28 SQ *KAI'S KITCHEN -$57.30
+
+All checks passed.
+
+This is a first draft from the month-end script. Please check it before it goes anywhere.

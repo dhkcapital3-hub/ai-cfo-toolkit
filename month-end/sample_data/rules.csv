@@ -1,0 +1,32 @@
+pattern,category,kind
+AUTOPAY,Credit card payment,exclude
+AUTOMATIC PAYMENT - THANK YOU,Credit card payment,exclude
+TRANSFER TO SAV,Transfer to savings,exclude
+OWNER DRAW,Owner draw,exclude
+SPONSORSHIP,Sponsorships,revenue
+YOUTUBE PARTNER,Platform payouts,revenue
+CONSULTING,Consulting & workshops,revenue
+EDITOR,Contractors,expense
+WEWORK,Rent & coworking,expense
+BOOKKEEPING,Professional fees,expense
+SERVICE FEE,Bank fees,expense
+WIRE FEE,Bank fees,expense
+META ADS,Advertising,expense
+GOOGLE ADS,Advertising,expense
+ADOBE,Software & subscriptions,expense
+EPIDEMIC SOUND,Software & subscriptions,expense
+FRAME.IO,Software & subscriptions,expense
+GOOGLE WORKSPACE,Software & subscriptions,expense
+DROPBOX,Software & subscriptions,expense
+NOTION,Software & subscriptions,expense
+CANVA,Software & subscriptions,expense
+SLACK,Software & subscriptions,expense
+B&H PHOTO,Equipment,expense
+DELTA,Travel,expense
+HILTON,Travel,expense
+AMTRAK,Travel,expense
+UBER *TRIP,Travel,expense
+HOTEL,Travel,expense
+SWEETGREEN,Meals,expense
+JOES PIZZA,Meals,expense
+BLUE BOTTLE,Meals,expense
