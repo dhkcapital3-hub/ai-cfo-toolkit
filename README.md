@@ -8,7 +8,7 @@ Small, auditable FP&A helpers for small businesses.
 
 No API keys. No network calls. No black box. Every number can be
 traced back to its inputs, and every draft commentary is marked
-for human review before it goes to a board or investor.
+for human review.
 
 Built by Diana Kwon.
 
