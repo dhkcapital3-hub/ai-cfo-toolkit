@@ -6,3 +6,4 @@ build/
 dist/
 
 month-end/output/
+month-end/output_vendor_audit/

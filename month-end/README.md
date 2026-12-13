@@ -88,6 +88,39 @@ python3 -m unittest discover -s tests -v
 See [CHATGPT.md](CHATGPT.md). An owner with ChatGPT can upload `bva.py` and the
 CSVs and ask it to run the script, with no Python on their own computer.
 
+## Subscription and vendor audit
+
+`vendor_audit.py` reads a year or two of the same bank and card exports and
+finds every recurring charge. It reuses the parsing in `bva.py`, so the same
+files and the same `rules.csv` work (transfers and card payments are set aside).
+
+It lists what to act on, with the dollars a year at stake:
+
+- **Two plans for one tool**, such as a second plan nobody cancelled.
+- **Double charges**: the same charge twice within three days.
+- **Price rises**: a subscription that costs more than it did a year ago.
+- **Renewals coming up**: yearly or quarterly charges due in the next 90 days.
+- **Overlapping tools**: two active tools in the same category.
+- **New this quarter** and **unknown payees**, for the owner to confirm.
+
+A charge counts as a subscription when it repeats on a regular schedule at a
+set price. Ads, contractors and other spend that varies every time are listed
+as vendors instead. `vendors.csv` (`pattern, vendor, category`) is the owner's
+list of who each payee is. It needs at least 13 months of exports to see yearly
+renewals, and the report says so when it gets less.
+
+```bash
+python3 make_vendor_sample.py         # 24 months of invented exports
+python3 vendor_audit.py --example     # writes output_vendor_audit/
+python3 vendor_audit.py --bank checking.csv card.csv --rules rules.csv --vendors vendors.csv
+```
+
+The bundled run is in [`sample_output_vendor_audit/`](sample_output_vendor_audit/).
+As with the month-end report, the script computes every number. The ChatGPT
+prompt only names unknown payees, writes yes-or-no questions for the owner and
+drafts refund or cancellation notes for the owner to send. Nothing is cancelled
+automatically.
+
 ## Limits
 
 - **Cash basis.** It reports money when it moves through the bank, not when it

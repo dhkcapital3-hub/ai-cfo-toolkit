@@ -1,0 +1,82 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Lantern &amp; Oak Media: subscription and vendor audit</title><style>
+:root{color-scheme:light dark;--bg:#fbfaf6;--ink:#29332d;--mute:#6b7469;--line:#e2e0d8;--panel:#eef0ea;--good:#4e7a55;--bad:#a5532f}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1f1c;--ink:#e8e6df;--mute:#a3aaa1;--line:#353a36;--panel:#262b27;--good:#8fbf94;--bad:#e09a76}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:960px;margin:0 auto;padding:32px 20px 64px}
+h1,h2{font-family:Georgia,serif;font-weight:500}h1{font-size:30px;margin:8px 0 4px}h2{font-size:21px;margin:36px 0 10px}
+.sub{color:var(--mute);margin:0 0 18px}.lead{font-size:17px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:20px 0}
+.kpi{background:var(--panel);border-radius:8px;padding:14px 16px}.kpi b{display:block;font:500 26px Georgia,serif}.kpi span{color:var(--mute);font-size:14px}
+.acts{list-style:none;padding:0;margin:0}.acts li{display:grid;grid-template-columns:170px 1fr auto;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.tag{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}.tag.w{color:var(--bad)}
+.amt{font-variant-numeric:tabular-nums;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:15px}th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);text-align:left;font-weight:500}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line)}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.up{color:var(--bad)}.checks{list-style:none;padding:0}.checks li{padding:4px 0}.ok{color:var(--good);font-weight:600}.no{color:var(--bad);font-weight:600}
+.foot{color:var(--mute);font-size:14px;margin-top:28px}
+@media(max-width:640px){.acts li{grid-template-columns:1fr}}
+</style></head><body><main><h1>Lantern &amp; Oak Media: subscription and vendor audit</h1>
+<p class='sub'>Bank and card exports from Dec 1, 2024 to Nov 28, 2026</p>
+<p class='lead'>Lantern &amp; Oak Media has 17 active subscriptions and fixed recurring charges, about $38,028 a year as of Nov 28, 2026. 2 items look like money wasted ($675.99 a year or refund), and price rises and overlapping tools put about $1,524 a year up for a decision.</p>
+<div class='kpis'>
+<div class='kpi'><span>Subscriptions and fixed charges</span><b>17</b><span>$38,028 a year</span></div>
+<div class='kpi'><span>Clearly wasted</span><b>$676</b><span>duplicate plan and double charge</span></div>
+<div class='kpi'><span>Up for a decision</span><b>$1,524</b><span>a year in price rises and overlaps</span></div>
+</div>
+<h2>What to act on (10)</h2>
+<ul class='acts'>
+<li><span class='tag w'>Double charge</span><span><b>Zoom.</b> Charged $15.99 twice on Aug 15, 2026. Ask for a refund.</span><span class='amt'>$15.99</span></li>
+<li><span class='tag w'>Two plans for one tool</span><span><b>Canva.</b> Two active monthly plans: CANVA* TEAMS ($55.00/mo) and CANVA* PRO ($55.00/mo). The newer one started Aug 26, 2026.</span><span class='amt'>$660.00/yr</span></li>
+<li><span class='tag'>Price rise</span><span><b>Google Workspace.</b> Now $72.00/mo, up from $60.00 a year ago (changed Apr 5, 2026). Check the plan or ask for the old price.</span><span class='amt'>$144.00/yr</span></li>
+<li><span class='tag'>Price rise</span><span><b>Adobe Creative Cloud.</b> Now $89.99/mo, up from $79.99 a year ago (changed Jun 2, 2026). Check the plan or ask for the old price.</span><span class='amt'>$120.00/yr</span></li>
+<li><span class='tag'>Price rise</span><span><b>Squarespace.</b> Now $276.00/yr, up from $216.00 a year ago (changed Jan 23, 2026). Check the plan or ask for the old price.</span><span class='amt'>$60.00/yr</span></li>
+<li><span class='tag'>Renewal coming up</span><span><b>Squarespace.</b> Renews about Jan 23, 2027 for about $276.00. Decide before then whether to keep it.</span><span class='amt'>$276.00/yr</span></li>
+<li><span class='tag'>Renewal coming up</span><span><b>Envato Elements.</b> Renews about Feb 10, 2027 for about $198.00. Decide before then whether to keep it.</span><span class='amt'>$198.00/yr</span></li>
+<li><span class='tag'>Overlapping tools</span><span><b>Adobe Creative Cloud + Canva.</b> Two design &amp; editing tools: Adobe Creative Cloud $1,080/yr, Canva $1,320/yr. Keeping one saves at least $1,080 a year.</span><span class='amt'>$1,079.88/yr</span></li>
+<li><span class='tag'>Overlapping tools</span><span><b>Dropbox + Google One.</b> Two file storage tools: Dropbox $1,080/yr, Google One $120/yr. Keeping one saves at least $120 a year.</span><span class='amt'>$119.88/yr</span></li>
+<li><span class='tag'>New this quarter</span><span><b>Otter.Ai.</b> New recurring charge since Sep 3, 2026: $16.99/mo. Confirm someone meant to keep it. It isn&#x27;t in vendors.csv yet, so ask ChatGPT what it is.</span><span class='amt'>$203.88/yr</span></li>
+</ul>
+<h2>Subscriptions and fixed recurring charges</h2>
+<table><thead><tr><th>Vendor</th><th>Plan</th><th>Cadence</th><th class='n'>Now</th><th class='n'>A year ago</th><th class='n'>Per year</th></tr></thead><tbody>
+<tr><td>WeWork</td><td>WEWORK MEMBERSHIP</td><td>monthly</td><td class='n'>$1,800.00</td><td class='n'>$1,800.00</td><td class='n'>$21,600</td></tr>
+<tr><td>Bookkeeper</td><td>BOOKKEEPING SERVICES LLC</td><td>monthly</td><td class='n'>$650.00</td><td class='n'>$650.00</td><td class='n'>$7,800</td></tr>
+<tr><td>Dropbox</td><td>DROPBOX BUSINESS</td><td>monthly</td><td class='n'>$90.00</td><td class='n'>$90.00</td><td class='n'>$1,080</td></tr>
+<tr><td>Adobe Creative Cloud</td><td>ADOBE *CREATIVE CLD</td><td>monthly</td><td class='n up'>$89.99</td><td class='n'>$79.99</td><td class='n'>$1,080</td></tr>
+<tr><td>Slack</td><td>SLACK TECHNOLOGIES</td><td>monthly</td><td class='n'>$87.50</td><td class='n'>$87.50</td><td class='n'>$1,050</td></tr>
+<tr><td>Frame.io</td><td>FRAME.IO SUBSCRIPTION</td><td>monthly</td><td class='n'>$75.00</td><td class='n'>$75.00</td><td class='n'>$900</td></tr>
+<tr><td>Google Workspace</td><td>GOOGLE WORKSPACE</td><td>monthly</td><td class='n up'>$72.00</td><td class='n'>$60.00</td><td class='n'>$864</td></tr>
+<tr><td>Canva</td><td>CANVA* TEAMS</td><td>monthly</td><td class='n'>$55.00</td><td class='n'>new</td><td class='n'>$660</td></tr>
+<tr><td>Canva</td><td>CANVA* PRO</td><td>monthly</td><td class='n'>$55.00</td><td class='n'>$55.00</td><td class='n'>$660</td></tr>
+<tr><td>Epidemic Sound</td><td>EPIDEMIC SOUND</td><td>monthly</td><td class='n'>$49.00</td><td class='n'>$49.00</td><td class='n'>$588</td></tr>
+<tr><td>Notion</td><td>NOTION LABS</td><td>monthly</td><td class='n'>$48.00</td><td class='n'>$48.00</td><td class='n'>$576</td></tr>
+<tr><td>Squarespace</td><td>SQUARESPACE INC</td><td>annual</td><td class='n up'>$276.00</td><td class='n'>$216.00</td><td class='n'>$276</td></tr>
+<tr><td>Otter.Ai</td><td>OTTER.AI</td><td>monthly</td><td class='n'>$16.99</td><td class='n'>new</td><td class='n'>$204</td></tr>
+<tr><td>Envato Elements</td><td>ENVATO ELEMENTS</td><td>annual</td><td class='n'>$198.00</td><td class='n'>$198.00</td><td class='n'>$198</td></tr>
+<tr><td>Zoom</td><td>ZOOM.US</td><td>monthly</td><td class='n'>$15.99</td><td class='n'>$15.99</td><td class='n'>$192</td></tr>
+<tr><td>Chase</td><td>MONTHLY SERVICE FEE</td><td>monthly</td><td class='n'>$15.00</td><td class='n'>$15.00</td><td class='n'>$180</td></tr>
+<tr><td>Google One</td><td>GOOGLE *GOOGLE ONE</td><td>monthly</td><td class='n'>$9.99</td><td class='n'>$9.99</td><td class='n'>$120</td></tr>
+</tbody></table>
+<p class='sub'>Stopped, not counted: Loom (last charged Apr 7, 2026)</p>
+<h2>Top vendors, last 12 months</h2>
+<table><thead><tr><th>Vendor</th><th>Category</th><th class='n'>Last 12 months</th><th class='n'>Prior 12 months</th><th class='n'>Change</th></tr></thead><tbody>
+<tr><td>M. Rivera (editor)</td><td>Contractors</td><td class='n'>$41,408</td><td class='n'>$37,922</td><td class='n'>$3,486</td></tr>
+<tr><td>K. Osei (editor)</td><td>Contractors</td><td class='n'>$37,895</td><td class='n'>$37,667</td><td class='n'>$227</td></tr>
+<tr><td>WeWork</td><td>Rent &amp; coworking</td><td class='n'>$21,600</td><td class='n'>$21,600</td><td class='n'>$0</td></tr>
+<tr><td>Meta Ads</td><td>Advertising</td><td class='n'>$19,106</td><td class='n'>$18,877</td><td class='n'>$229</td></tr>
+<tr><td>Google Ads</td><td>Advertising</td><td class='n'>$16,343</td><td class='n'>$18,147</td><td class='n'>-$1,804</td></tr>
+<tr><td>Bookkeeper</td><td>Professional fees</td><td class='n'>$7,800</td><td class='n'>$7,800</td><td class='n'>$0</td></tr>
+<tr><td>B&amp;H Photo</td><td>Equipment</td><td class='n'>$2,880</td><td class='n'>$2,880</td><td class='n'>$0</td></tr>
+<tr><td>Dropbox</td><td>File storage</td><td class='n'>$1,080</td><td class='n'>$1,080</td><td class='n'>$0</td></tr>
+<tr><td>Slack</td><td>Team chat</td><td class='n'>$1,050</td><td class='n'>$1,050</td><td class='n'>$0</td></tr>
+<tr><td>Adobe Creative Cloud</td><td>Design &amp; editing</td><td class='n'>$1,020</td><td class='n'>$960</td><td class='n'>$60</td></tr>
+<tr><td>Blue Bottle Coffee</td><td>Meals</td><td class='n'>$902</td><td class='n'>$874</td><td class='n'>$27</td></tr>
+<tr><td>Frame.io</td><td>Video review</td><td class='n'>$900</td><td class='n'>$900</td><td class='n'>$0</td></tr>
+</tbody></table>
+<h2>Checks before anyone relies on this</h2>
+<ul class='checks'>
+<li><span class='ok'>Pass</span> Exports cover at least 13 months, so yearly renewals and price rises show up. <span class='sub'>727 days, Dec 1, 2024 to Nov 28, 2026</span></li>
+<li><span class='ok'>Pass</span> Every outgoing chase_checking_24m.csv row is in the audit or set aside. <span class='sub'>168 rows, -$406,987.83 = vendors -$214,052.04 + set aside -$192,935.79</span></li>
+<li><span class='ok'>Pass</span> chase_checking_24m.csv running balance ties row to row. <span class='sub'>239 links checked, 0 breaks</span></li>
+<li><span class='ok'>Pass</span> Every outgoing chase_card_24m.csv row is in the audit or set aside. <span class='sub'>385 rows, -$96,935.79 = vendors -$96,935.79 + set aside $0.00</span></li>
+</ul>
+<p class='foot'>Every number comes from the script. A subscription is a charge that repeats on a regular schedule at a steady amount; ads and contractors that repeat at varying amounts are listed as vendors, not subscriptions. Nothing is cancelled automatically: the owner decides each item.</p></main></body></html>

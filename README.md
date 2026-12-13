@@ -44,6 +44,16 @@ standard library only, so it also runs inside ChatGPT.
 cd month-end && python3 bva.py --example
 ```
 
+The same folder has a **subscription and vendor audit**. Point
+`vendor_audit.py` at a year or two of the same exports and it lists every
+recurring charge, then what to act on: two plans for one tool, double
+charges, price rises, renewals coming up and overlapping tools.
+[Sample report](month-end/sample_output_vendor_audit/report.md).
+
+```bash
+cd month-end && python3 vendor_audit.py --example
+```
+
 ## Install
 
 ```bash

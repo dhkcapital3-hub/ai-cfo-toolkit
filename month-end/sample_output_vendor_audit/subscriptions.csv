@@ -1,0 +1,23 @@
+vendor,category,plan,type,cadence,status,current_amount,amount_a_year_ago,annual_cost,started,last_charge,next_expected,price_changes
+M. Rivera (editor),Contractors,PAYPAL TRANSFER EDITOR M RIVERA,"regular, amount varies",monthly,active,3904.64,2928.22,41407.83,2024-12-04,2026-11-04,2026-12-05,
+K. Osei (editor),Contractors,PAYPAL TRANSFER EDITOR K OSEI,"regular, amount varies",monthly,active,2489.01,2679.28,37894.72,2024-12-18,2026-11-18,2026-12-19,
+WeWork,Rent & coworking,WEWORK MEMBERSHIP,subscription,monthly,active,1800.00,1800.00,21600.00,2024-12-01,2026-11-01,2026-12-02,
+Meta Ads,Advertising,META ADS,"regular, amount varies",monthly,active,2144.62,1888.96,19105.78,2024-12-06,2026-11-06,2026-12-07,
+Google Ads,Advertising,GOOGLE ADS,"regular, amount varies",monthly,active,1364.10,2082.41,16343.27,2024-12-08,2026-11-08,2026-12-09,
+Bookkeeper,Professional fees,BOOKKEEPING SERVICES LLC,subscription,monthly,active,650.00,650.00,7800.00,2024-12-10,2026-11-10,2026-12-11,
+Dropbox,File storage,DROPBOX BUSINESS,subscription,monthly,active,90.00,90.00,1080.00,2024-12-09,2026-11-09,2026-12-10,
+Adobe Creative Cloud,Design & editing,ADOBE *CREATIVE CLD,subscription,monthly,active,89.99,79.99,1079.88,2024-12-02,2026-11-02,2026-12-03,2026-06-02: 79.99 -> 89.99
+Slack,Team chat,SLACK TECHNOLOGIES,subscription,monthly,active,87.50,87.50,1050.00,2024-12-24,2026-11-24,2026-12-25,
+Frame.io,Video review,FRAME.IO SUBSCRIPTION,subscription,monthly,active,75.00,75.00,900.00,2024-12-04,2026-11-04,2026-12-05,
+Google Workspace,Email & docs,GOOGLE WORKSPACE,subscription,monthly,active,72.00,60.00,864.00,2024-12-05,2026-11-05,2026-12-06,2026-04-05: 60.00 -> 72.00
+Canva,Design & editing,CANVA* TEAMS,subscription,monthly,active,55.00,,660.00,2026-08-26,2026-11-26,2026-12-27,
+Canva,Design & editing,CANVA* PRO,subscription,monthly,active,55.00,55.00,660.00,2024-12-21,2026-11-21,2026-12-22,
+Epidemic Sound,Music licensing,EPIDEMIC SOUND,subscription,monthly,active,49.00,49.00,588.00,2024-12-02,2026-11-02,2026-12-03,
+Notion,Notes & planning,NOTION LABS,subscription,monthly,active,48.00,48.00,576.00,2024-12-18,2026-11-18,2026-12-19,
+Squarespace,Website,SQUARESPACE INC,subscription,annual,active,276.00,216.00,276.00,2025-01-23,2026-01-23,2027-01-23,2026-01-23: 216.00 -> 276.00
+Otter.Ai,Unknown,OTTER.AI,subscription,monthly,active,16.99,,203.88,2026-09-03,2026-11-03,2026-12-03,
+Envato Elements,Stock assets,ENVATO ELEMENTS,subscription,annual,active,198.00,198.00,198.00,2025-02-10,2026-02-10,2027-02-10,
+Zoom,Video calls,ZOOM.US,subscription,monthly,active,15.99,15.99,191.88,2024-12-15,2026-11-15,2026-12-16,
+Chase,Bank fees,MONTHLY SERVICE FEE,subscription,monthly,active,15.00,15.00,180.00,2024-12-28,2026-11-28,2026-12-29,
+Google One,File storage,GOOGLE *GOOGLE ONE,subscription,monthly,active,9.99,9.99,119.88,2024-12-12,2026-11-12,2026-12-13,
+Loom,Video messages,LOOM INC,subscription,monthly,stopped,15.00,15.00,0,2024-12-07,2026-04-07,,
