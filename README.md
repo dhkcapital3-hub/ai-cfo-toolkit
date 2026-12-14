@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
 
-Small, auditable FP&A helpers for finance teams.
+Auditable FP&A helpers for finance teams.
 
 No API keys. No network calls. No black box. Every number can be
 traced back to its inputs, and every draft commentary is marked
