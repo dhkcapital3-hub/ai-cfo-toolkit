@@ -5,12 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ai-cfo-toolkit"
 version = "0.1.0"
-description = "Small, auditable FP&A helpers for startups: variance, forecasts, runway, and a monthly CFO pack"
+description = "Small, auditable FP&A helpers: variance, forecasts, runway, and a monthly CFO pack"
 readme = "README.md"
 authors = [{name = "Diana Kwon", email = "godiana1101@gmail.com"}]
 license = {text = "MIT"}
 requires-python = ">=3.10"
-keywords = ["finance", "fp-and-a", "cfo", "startup-finance", "python"]
+keywords = ["finance", "fp-and-a", "cfo", "corporate-finance", "python"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",

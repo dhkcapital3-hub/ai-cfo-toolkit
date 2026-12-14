@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
 
-Small, auditable FP&A helpers for small businesses.
+Small, auditable FP&A helpers for finance teams.
 
 No API keys. No network calls. No black box. Every number can be
 traced back to its inputs, and every draft commentary is marked
@@ -14,9 +14,9 @@ Built by Diana Kwon.
 
 ## Who it's for
 
-Small businesses doing a real monthly close with no
-FP&A team behind them — the company too small for enterprise
-software, too serious for a spreadsheet and gut feel.
+Finance teams that want a fast, explainable monthly close:
+variance, forecasts and runway that trace back to the inputs,
+with no black box.
 
 ## What it does
 
@@ -34,7 +34,7 @@ software, too serious for a spreadsheet and gut feel.
 ## Month-end report from raw bank exports
 
 New: [`month-end/`](month-end/) runs the whole month-end budget vs actual
-from the bank and card CSVs a small business already downloads. It sorts
+from the bank and card CSVs a business already downloads. It sorts
 every transaction by the owner's rules, flags lines off budget, checks that
 the bank balance ties to the cent, drafts the owner's note, and hands the
 judgment calls to ChatGPT without letting it change a number. One file,

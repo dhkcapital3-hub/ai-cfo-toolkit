@@ -1,6 +1,6 @@
 # Month-end budget vs actual, from raw bank exports
 
-A small business downloads its bank and card activity, runs one command, and gets
+A business downloads its bank and card activity, runs one command, and gets
 its month-end budget vs actual report, a draft note to the owner, and a short list
 of the transactions that need a human decision.
 
